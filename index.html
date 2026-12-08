@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法律とは何なのか｜問いのアーカイブ</title>
+<meta name="description" content="歩道の自転車から、鬼ごっこ、クラブでの踊り、友達との対話へ。人間は法律がなくても、共に生きていけるのか。">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182e2a;--green:#245b4b;--muted:#50655e;--line:#cdd7cf;--paper:#f8f9f6;--serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif}
+body{max-width:1250px;margin:auto;padding:0 5%;background:var(--paper);color:var(--ink);font:16px/1.85 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+header,footer,nav,.bar,.meta,.intro,#active{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header,footer{padding:24px 0;border-bottom:1px solid var(--line);font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:55px}
+a{color:inherit;text-underline-offset:5px}header a{text-decoration:none}.brand{font:600 19px var(--serif);letter-spacing:.08em}
+.intro{padding:52px 0 44px}.intro svg{width:33%;flex-shrink:0}
+.kicker,h3{color:var(--green);font-size:14px;letter-spacing:.12em;margin:0}
+h1{font:500 clamp(38px,5vw,66px)/1.5 var(--serif);letter-spacing:.03em;margin:12px 0}
+.intro p:last-child{margin:0;color:var(--muted)}
+.collection{display:grid;grid-template-columns:28% 1fr;gap:7%;border-top:1px solid var(--ink);padding-top:30px}
+section,aside{min-width:0}label,h2{font-weight:600;font-size:17px;margin:0}
+button,select,input{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0}
+input{display:block;width:100%;border:1px solid #95a99f;padding:8px 12px;background:white;margin:12px 0}
+button,select{cursor:pointer;font-size:14px}button:hover,a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid #a74c2b;outline-offset:3px}
+#tags,.row{display:flex;flex-wrap:wrap;gap:3px 9px}
+.tag{color:var(--green);padding:1px 4px}.tag[aria-pressed=true]{color:white;background:var(--green)}
+aside h2{margin:30px 0 12px}.group{display:grid;grid-template-columns:1fr auto;width:100%;text-align:left;border-top:1px solid var(--line);padding:13px 12px;gap:3px 10px}
+.group[aria-pressed=true]{background:#e3ede6;box-shadow:inset 3px 0 var(--green)}
+small{grid-column:1/-1;font-size:14px;color:var(--muted);line-height:1.65}.group strong{font-size:16px}
+.bar{gap:12px}.bar h2{font:600 23px var(--serif)}#total{margin-right:auto;font-size:14px}
+select{border-bottom:1px solid var(--line);padding:3px}
+.caption,.note,.meta,#active{font-size:14px;color:var(--muted)}.caption{margin:12px 0 22px}
+#active{overflow-wrap:anywhere}#active:not(:empty){padding:10px 12px;background:#e3ede6;margin:15px 0}
+.clear{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+h3{margin-top:28px;border-bottom:1px solid var(--green);padding:0 0 8px;font:500 19px Georgia,serif;letter-spacing:.08em}
+article{padding:22px 0;border-bottom:1px solid var(--line)}
+.meta span:first-child{color:#884324}
+blockquote{font:500 22px/1.85 var(--serif);margin:12px 0;white-space:pre-line;overflow-wrap:anywhere}
+.note{border-left:2px solid var(--line);padding-left:14px}.empty{padding:30px 0}
+@media(max-width:760px){
+body{padding:0 5%}header{gap:6px;padding:20px 0}nav{gap:12px}.brand{font-size:16px;letter-spacing:0}
+.intro{position:relative;padding:36px 0 26px}.intro svg{width:23%;position:absolute;right:0;top:16px}
+h1{font-size:clamp(29px,9vw,46px);margin:17px 0 10px}.intro br{display:none}
+.collection{display:block;padding-top:18px}section{margin-top:28px;border-top:1px solid var(--ink);padding-top:20px}
+#groups{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.group:first-child{grid-column:1/-1}
+.group{padding:8px 6px;gap:3px;align-content:start}.group strong{font-size:14px}.group span{font-size:12px}
+small{font-size:13px}aside h2{margin:16px 0 8px}
+#tags{gap:2px 5px}.bar h2{font-size:20px}blockquote{font-size:20px}
+footer{flex-wrap:wrap}.meta{gap:5px;font-size:13px}}
+@media(max-width:370px){#groups{grid-template-columns:1fr}header{flex-wrap:wrap}.bar{gap:6px}.intro svg{display:none}}
+.source{display:block;margin-top:12px;font-size:15px;color:var(--green);overflow-wrap:anywhere}#tags{max-height:150px;overflow:auto}blockquote{overflow-wrap:anywhere}
+html{scroll-padding-top:20px}.today{padding:30px 5%;background:#e8eeea;border:0;margin:0}.today h2,.return h2,#journey h2{font:500 clamp(24px,3vw,35px)/1.65 var(--serif);margin:12px 0 20px;text-wrap:pretty}.today a,#journey a,.return a,.routes a{font-size:14px;color:var(--green);display:inline-block}#journey{padding:44px 0 0;margin:0;border:0}#journey ol{padding:0;margin:0;list-style:none}#journey li{display:grid;grid-template-columns:25% 1fr;gap:4%;border-top:1px solid var(--line);padding:26px 0}#journey li>div:first-child{color:#884324;font-size:14px;letter-spacing:.06em;padding-top:4px}#journey h3{margin:0;padding:0;border:0;font:500 clamp(21px,2.2vw,27px)/1.55 var(--serif);letter-spacing:.02em;color:var(--ink)}#journey li p{max-width:42em;margin:10px 0}.return{border-top:1px solid var(--ink);margin-top:16px;padding:35px 0}.return p{max-width:46em}.routes{border-top:1px solid var(--line);padding:26px 0}.routes div{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px}
+@media(max-width:760px){#journey li{display:block;padding:22px 0}#journey li>div:first-child{margin-bottom:8px}.today h2{font-size:clamp(21px,5.5vw,27px)}.today h2 br{display:none}.today{padding:22px 5%}.intro{display:block}.intro svg{display:none}#journey{padding-top:22px}.return{padding:24px 0}.intro h1{font-size:clamp(27px,8.4vw,46px)}}
+
+.origins{padding:28px 0 12px;border-top:1px solid var(--ink)}.origins h2{font:500 clamp(22px,3vw,31px)/1.6 var(--serif)}#origins{display:grid;grid-template-columns:auto repeat(4,1fr);gap:8px}.origin{display:flex;flex-wrap:wrap;justify-content:space-between;align-content:flex-start;gap:6px;padding:14px 12px;text-align:left;border:1px solid var(--line);line-height:1.6}.origin strong{font-size:16px}.origin small{flex-basis:100%;font-size:13px}.origin span{font-size:13px}.origin[aria-pressed=true]{background:var(--green);color:white}.origin[aria-pressed=true] small{color:inherit}.origin:hover{border-color:var(--green);text-decoration:none}.digest{font:500 20px/1.85 var(--serif);margin:14px 0}.meta{flex-wrap:wrap;gap:3px 10px}
+@media(max-width:950px){#origins{grid-template-columns:repeat(2,minmax(0,1fr))}.origin:first-child{grid-column:1/-1}.origin{padding:9px}.origin strong{font-size:14px}.origin small{font-size:12px}}
+@media(max-width:760px){#tags{max-height:80px}.origins .caption{margin:8px 0 14px}#groups small{display:none}.group[aria-pressed=true] small{display:block}}
+
+.group[hidden]{display:none}.abstract{margin:8px 0 14px}.source{font:500 20px/1.65 var(--serif)}#total{white-space:nowrap}.bar{flex-wrap:wrap}.origins .caption strong{color:var(--green)}
+@media(max-width:760px){#groups{max-height:215px;overflow:auto}.bar h2{font-size:17px}.bar{gap:6px}.bar select{font-size:13px}}
+
+.map-link a{display:inline-block;color:#245b4b;font-weight:600;margin-bottom:4px}@media(max-width:520px){header{flex-wrap:wrap}header nav{font-size:13px;gap:10px}}
+
+</style><style>
+#flow{--cols:26% 34% 1fr;--rail:46px;padding:20px 0 0;margin:0;border:none;line-height:1.5}.flow-page header{padding:15px 0}.flow-top,.flow-end{display:flex;align-items:center;justify-content:space-between;gap:12px}#flow-title{font:500 clamp(25px,3vw,36px)/1.45 var(--serif);letter-spacing:.025em;margin:0}.flow-top :is(a,button){font-size:14px;white-space:nowrap;color:var(--green);text-decoration:underline;text-underline-offset:5px}.flow-note{margin:6px 0 18px;color:var(--muted);font-size:14px}.flow-cols,.moment summary{display:grid;grid-template-columns:var(--cols);align-items:center;gap:12px;padding:0 29px 0 var(--rail)}.flow-cols{padding-block:8px;color:var(--green);font-size:13px;letter-spacing:.12em;background:#e7eee9}.thread{position:relative}.thread:before{content:"";position:absolute;top:24px;bottom:0;left:19px;width:1px;background:#a1b8ae}.moment{border-bottom:1px solid var(--line)}.moment summary{position:relative;list-style:none;cursor:pointer;min-height:52px;padding-block:10px;font-size:14px}.moment summary::-webkit-details-marker{display:none}.moment summary:after{content:"＋";position:absolute;right:6px;color:var(--green);font-size:16px}.moment[open] summary:after{content:"−"}.moment summary:hover,.moment[open]{background:#eff3ef}.moment summary:focus-visible{outline:2px solid #9c4f32;outline-offset:1px}.scene{color:#7e4128}.scene b{position:absolute;top:50%;left:5px;transform:translateY(-50%);display:grid;place-items:center;width:29px;height:29px;border-radius:50%;font:14px Georgia,serif;background:var(--paper);border:1px solid #91aba0;color:var(--green)}.moment[open] b,.moment summary:hover b{background:var(--green);color:white}.moment strong{font:600 clamp(15px,1.38vw,18px)/1.55 var(--serif)}.idea{color:#38584e}.backstory{padding:3px 6% 20px var(--rail);font-size:15px;line-height:1.85}.backstory p{max-width:48em;margin:4px 0 9px}.backstory div{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--green)}.flow-end{background:#1c5145;color:#fff;text-decoration:none;padding:18px 20px;justify-content:flex-start;gap:24px}.flow-end span{font-size:14px;white-space:nowrap}.flow-end strong{font:500 clamp(17px,1.7vw,22px)/1.6 var(--serif)}.flow-end span:last-child{margin-left:auto}.flow-page main{padding-bottom:32px}
+@media(max-width:900px){#flow{--cols:24% 35% 1fr}.moment summary{font-size:13px}.flow-end{gap:12px}}
+@media(max-width:700px){#flow{--rail:40px;padding-top:16px}.flow-top{flex-wrap:wrap;gap:6px}.flow-note{font-size:13px;margin:10px 0}.flow-cols{display:none}.moment summary{display:block;padding-block:11px}.moment summary:after{top:12px}.scene,.idea,.moment strong{display:block}.moment strong{margin:2px 0;font-size:17px}.scene b{top:22px}.flow-end{display:block;padding:16px}.flow-end strong{display:block;margin-top:6px}.flow-end span:last-child{display:none}.flow-page header{flex-wrap:wrap}.backstory{font-size:14px}}
+@page{size:A4 landscape;margin:12mm}
+@media print{body.flow-page{max-width:none;padding:0;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}.flow-page header,.flow-top button,.flow-note,.backstory,.moment summary:after{display:none!important}.flow-page #flow{padding:0;--cols:26% 34% 1fr}.flow-page #flow-title{font-size:23px;margin-bottom:12px}.flow-page .moment summary{min-height:46px;font-size:12px;padding-block:6px}.flow-page .moment strong{font-size:15px}.flow-page .flow-end strong{font-size:17px}}
+
+#journey:has(.longread){padding:22px 0 8px}.longread>summary{cursor:pointer;color:var(--green);font:500 19px/1.7 var(--serif)}.longread>summary:focus-visible{outline:2px solid #9c4f32}.moment summary{position:relative}.thread:before{pointer-events:none}
+
+</style>
+<script>if(/^#(main|origin|hypothesis|structure|examples|will|questions|history)$/.test(location.hash))location.replace('notes.html'+location.hash)</script>
+
+</head><body>
+<header><a href="index.html" class="brand">問いのアーカイブ</a><nav><a href="flow.html">問いの流れ</a><a href="map.html">世界地図</a><a href="#search">資料を探す</a><a href="notes.html">研究ノート</a></nav></header>
+<main>
+<div class="intro"><div><p class="kicker">研究記録</p>
+<h1>法律とは何なのか。</h1><p>歩道でベルを鳴らされたとき、なぜ自分が道を譲るのかと思った。<br>けれど、自分も自転車で歩道を走ることがある。</p></div>
+<svg viewBox="0 0 400 200" aria-hidden="true" fill="none" stroke="#225848"><circle cx="144" cy="100" r="84"/><circle cx="255" cy="100" r="84"/><path d="M200 0v200" stroke="#ac4b2b" stroke-dasharray="4 4"/><path d="M0 135C100 135 118 35 200 100S310 148 400 52" stroke-width="2"/><circle cx="200" cy="100" r="6" stroke="none" fill="#ac4b2b"/></svg></div>
+
+<section id="conclusion" class="today">
+<p class="kicker">現在の問い</p>
+<h2>人間は法律がなくても、<br>共に生きていけるのか。</h2>
+<a href="#flow">問いの流れを図で見る ↓</a>　<a href="notes.html#synthesis">研究ノートを読む ↗</a>　<a href="#search">問いが生まれた場面から探す ↓</a>
+</section>
+<section id="flow" aria-labelledby="flow-title"><div class="flow-top"><h2 id="flow-title">どこで、問いが変わったか。</h2><a href="flow.html">図だけを見る ↗</a></div>
+<p class="flow-note">メモと対話をもとに、考えのつながりをたどる。各行を開くと、元の言葉や資料を読めます。</p>
+<div class="flow-cols" aria-hidden="true"><span>きっかけ</span><span>生まれた問い</span><span>気づき・仮説</span></div><div class="thread"><details class="moment"><summary><span class="scene"><b>01</b>歩道でベルを鳴らされた</span><strong>なぜ、こっちが避けるのか。</strong><span class="idea">自分も自転車で歩道を走る。</span></summary>
+<div class="backstory"><small>自問自答</small><p>「なんで避けようとしないの？」のすぐ後に「車道を走るのが怖い？」と書いた。相手も安心して通れる場所を探していたのかもしれない。</p><div><a href="index.html?origin=self#search">歩道のメモ ↗</a><a href="notes.html#origin">出発点 ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>02</b>友達に自転車の話をした</span><strong>そもそも、なぜ法律があるのか。</strong><span class="idea">違反を問う前に、決まりの理由を考える。</span></summary>
+<div class="backstory"><small>友達との対話</small><p>自転車の話ばかりしていると、何を許せるかという話に戻ってしまう。友達と話すうちに、自転車は問いのきっかけだったと気づいた。「逸脱」「迷惑」「倫理」をいったん脇に置いた。</p><div><a href="notes.html#origin">友達との対話を振り返る ↗</a><a href="process.html#step3">「逸脱」を外した発言 ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>03</b>鬼ごっこを思い浮かべた</span><strong>鬼が替わる決まりがなかったら？</strong><span class="idea">ルールがあるから、一緒に遊べる。</span></summary>
+<div class="backstory"><small>AIとの会話</small><p>タッチで鬼が替わると思っている人と、目が合えば替わると思っている人。二人が同じ遊びをするには、何を共有すればいいか。ここから、法律も同じ世界を共有するための線かもしれないと考えた。</p><div><a href="process.html#step2">鬼ごっこの発言 ↗</a><a href="notes.html#hypothesis">世界を共有するという仮説 ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>04</b>車の見えない赤信号</span><strong>信号と自分の判断がずれたら？</strong><span class="idea">行動の手前に「そうしたい」がある。</span></summary>
+<div class="backstory"><small>AIとの会話</small><p>渡れると感じることと、実際に安全であることは別だ。赤で渡ろうとする人は、決まりを破りたいのか、ただ向こう側に行きたいのか。罰があっても行動する理由へと問いが広がった。</p><div><a href="notes.html#examples">信号と自己判断 ↗</a><a href="process.html#step4">欲求についての発言 ↗</a><a href="process.html#step6">罰と動機 ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>05</b>クラブで一歩、音に乗る</span><strong>どこからが「踊り」なのか。</strong><span class="idea">線を引いても、解釈する人がいる。</span></summary>
+<div class="backstory"><small>AIとの会話</small><p>「踊ってはいけない」と決めても、一歩のステップをどう扱うかは残る。人によって判断が違うから決まりをつくったはずなのに、決まりを使うときにも人の判断が入る。吸い殻をめぐっては、配慮をいつルールにするのかも気になった。</p><div><a href="process.html#step5">クラブの発言 ↗</a><a href="index.html?group=3&amp;q=ダンス%20第102号#search">国会の質問と答弁 ↗</a><a href="process.html#step7">ルールとマナー ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>06</b>「継続しない」と書いた</span><strong>明日も一緒に暮らすには？</strong><span class="idea">「共有する」に「続ける」が加わった。</span></summary>
+<div class="backstory"><small>AIとの会話</small><p>「私利私欲だけで動いていると、それはそれは世界が荒れてしまうし、継続しない。」この言葉から、目の前でぶつからずに済むことと、同じ場所で暮らし続けられることを分けて考えた。</p><div><a href="process.html#step8">そのときの仮説 ↗</a><a href="notes.html#origins">法の起源と暮らし ↗</a><a href="notes.html#world">婚姻年齢の変化 ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>07</b>もう一度、歩道を考えた</span><strong>通ってよいなら、譲らせてもよい？</strong><span class="idea">合法かどうかと、行為の良し悪しを分ける。</span></summary>
+<div class="backstory"><small>AIとの会話</small><p>仮に自転車で通れる歩道でも、毎回歩く人だけが端に寄るならどうだろう。続いている秩序を、誰がどんな負担で支えているのかが気になり始めた。</p><div><a href="process.html#step10">良し悪しについての発言 ↗</a><a href="notes.html#judgment">歩道に戻ったときの問い ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>08</b>友達と「守る」を話した</span><strong>守るための線は、いつ人を縛る？</strong><span class="idea">線を引く人と、従う人は同じとは限らない。</span></summary>
+<div class="backstory"><small>友達との対話</small><p>録音17で「自分たちを守るために作ったルールが、自分たちを縛るためのルールになっている」という言葉が出た。本人が引き受ける危険が周りにも及ぶなら、どこまで介入できるのか。別の枝では、宗教や国境が線の引き方にどう残るかを考えた。</p><div><a href="notes.html#voice17">録音17の記録 ↗</a><a href="notes.html#borders">宗教と国境 ↗</a><a href="notes.html#maps">欧州の分布を比べる ↗</a></div></div></details>
+<details class="moment"><summary><span class="scene"><b>09</b>鬼ごっこと歩道を振り返る</span><strong>人間は法律がなくても、共に生きていけるのか。</strong><span class="idea">一緒に暮らすための決まりは、どこまで法律である必要があるのか。</span></summary>
+<div class="backstory"><small>これまでの問いを振り返って</small><p>鬼ごっこなら、集まった人たちで鬼の替わり方を決められる。歩道ですれ違うのは、もう会わないかもしれない人だ。立ち止まったり、速度を落としたりするだけで、話し合わずに道を分け合えることもある。では、どちらも譲りたくないときはどうするのだろう。</p><div><a href="notes.html#examples">鬼ごっこの例 ↗</a><a href="notes.html#judgment">歩道に戻った問い ↗</a><a href="notes.html#synthesis">現在の問い ↗</a></div></div></details>
+</div><a class="flow-end" href="notes.html#synthesis"><span>研究ノート</span><strong>約束や気遣いでできることと、法律が必要になる場面を考える。</strong><span aria-hidden="true">↗</span></a></section>
+<section id="journey">
+<details class="longread"><summary>四つの場面を文章で読み返す</summary><p class="caption">メモと対話をもとに振り返る。各場面の下に、手がかりになった記録や資料を添えた。</p>
+<ol>
+<li><div>歩道</div><div><h3>「なんで避けようとしないの？」</h3>
+<p>そのすぐ後に「車道を走るのが怖い？」と書いていた。自分は歩道を安心して歩きたい。自転車の人も、安心して走れる場所を探しているのかもしれない。二人の望みが重なったら、どちらが道を譲るのか。</p>
+<a href="?origin=self#search">歩道でのメモと問いを読む</a></div></li>
+<li><div>鬼ごっこ</div><div><h3>なぜ人はルールをつくるのか。</h3>
+<p>「なぜ人は法律を破るのか」と考えているうちは、決まりがすでにあることを前提にしていた。鬼ごっこでは、タッチされたら鬼が替わると決めることで、みんなで遊べる。法律にも、一緒に何かをするための条件をつくる働きがあるのだろうか。</p>
+<a href="notes.html#examples">赤信号と鬼ごっこの記録を読む</a></div></li>
+<li><div>クラブ</div><div><h3>一歩ステップを踏んだら、もう踊りか。</h3>
+<p>人によって判断が違うから、共通の線を引く。ところが「踊ってはいけない」と決めても、その一歩を踊りとみなすかは、また誰かが判断する。自分の関心は、決まりを守る人から、決まりを解釈する人にも広がった。</p>
+<a href="?group=3&amp;q=ダンス%20第102号#search">「ダンス」の定義をめぐる国会のやりとりを読む</a></div></li>
+<li><div>対話の後</div><div><h3>人間は法律がなくても、共に生きていけるのか。</h3>
+<p>友達との対話で、人を守るためのルールが人を縛ることもある、という話が出た。そこで、最初の歩道に戻ってみる。知らない人同士でも、目が合って自然に道を譲り合うことがある。そのやりとりだけで、明日も同じ道を安心して使えるだろうか。</p>
+<a href="notes.html#voice17">友達との対話を読む</a>　<a href="notes.html#synthesis">現在の問いを読む</a></div></li>
+</ol></details></section>
+<section class="return"><p class="kicker">いまの仮説　／　もう一度、歩道へ</p>
+<h2>同じ道を、明日も一緒に使うために。</h2>
+<p>法律は、違うことを望む人たちが、同じ世界で暮らし続けるために引く線なのだと思う。ただ、同じ道を使えても、毎回、歩く人だけが端に寄るなら、その線は誰にとって都合がいいのだろう。</p>
+<p>次の観察案として、歩道ですれ違うときに誰が速度を落とし、誰が立ち止まり、誰が進路を変えたかを記録する。通行が認められているかと、その場での振る舞いをどう感じたかも分けて考える。</p>
+<a href="notes.html#judgment">行為の良し悪しを考える</a>　<a href="notes.html#dec08">「共有」から「継続」へ</a></section>
+<div class="routes"><h2>資料をたどる</h2>
+<div><a href="map.html">参照資料の世界地図</a><a href="#search">全116件を検索</a><a href="world.html">世界の資料集 87件</a><a href="notes.html#maps">欧州の分布地図</a><a href="notes.html#poverty">欧州の貧困比較</a><a href="world.html?voices">うち対話に関連する27件</a></div></div>
+<div id="search">
+<div class="origins"><h2>問いはどこで生まれたか。</h2>
+<p class="caption"><strong>思考の記録20件と参照資料96件</strong>をまとめて検索できます。参照資料には原文抜粋9件と世界の資料集87件を収録。対話をもとに調べた27件は、世界の資料集に含まれます。</p>
+<p class="map-link"><a href="map.html">世界地図で参照資料96件を探す →</a></p><div id="origins" role="group" aria-label="問いが生まれた場面"></div>
+<p class="caption">記録が残る場所を手がかりに分類した。本人の単独メモは自問自答と推定し、AIとの会話には本人が書いた言葉を収録した。対話の要約は発言の引用と区別している。</p>
+</div><div class="collection"><aside>
+<label for="q">資料を検索</label><input id="q" type="search" placeholder="国・話題・資料名" autocomplete="off">
+<div id="tags" aria-label="タグで絞り込む"></div>
+<h2>話題から探す</h2><div id="groups"></div>
+</aside>
+<section><div class="bar"><h2 id="result-title">記録と資料</h2><span id="total" role="status"></span><select id="order" aria-label="表示順"><option value="asc">記録順</option><option value="desc">逆順</option></select></div>
+<p class="caption">資料名から出典を開けます。法令・統計のほか、研究論文や公的解説を含みます。</p>
+<div id="active"></div><div id="results"></div></section></div></div>
+<footer><a href="notes.html">研究ノートを読む</a><a href="#">先頭へ</a></footer>
+</main><script>
+const records = [
+  {
+    "date": "2026-12-02",
+    "time": "14:39",
+    "type": "素材庫のメモ",
+    "category": 0,
+    "tags": [
+      "自転車",
+      "歩道",
+      "逆走"
+    ],
+    "body": "歩道を走る自転車、特に逆走してくる自転車はなんであんなに態度がでかいんだろう。"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:40",
+    "type": "素材庫の問い",
+    "category": 1,
+    "tags": [
+      "自転車",
+      "歩道",
+      "逆走"
+    ],
+    "body": "逆走するほど急いでいる？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:40",
+    "type": "素材庫の問い",
+    "category": 0,
+    "tags": [
+      "自転車",
+      "歩道",
+      "歩行者"
+    ],
+    "body": "自分が邪魔だった？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:41",
+    "type": "素材庫の問い",
+    "category": 0,
+    "tags": [
+      "自転車",
+      "歩道",
+      "危険"
+    ],
+    "body": "歩行者と比べて明らかに凶器なのに、なぜあんなにガンガンくるの？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:41",
+    "type": "素材庫の問い",
+    "category": 1,
+    "tags": [
+      "自転車",
+      "歩道",
+      "車道"
+    ],
+    "body": "車道走らないの？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:44",
+    "type": "素材庫の問い",
+    "category": 0,
+    "tags": [
+      "自転車",
+      "歩道",
+      "視線"
+    ],
+    "body": "なんでこっちを睨むの？歩道だよ？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:46",
+    "type": "素材庫の問い",
+    "category": 0,
+    "tags": [
+      "自転車",
+      "歩道",
+      "すれ違い"
+    ],
+    "body": "なんで避けようとしないの？"
+  },
+  {
+    "date": "2026-12-02",
+    "time": "14:46",
+    "type": "素材庫の問い",
+    "category": 1,
+    "tags": [
+      "自転車",
+      "歩道",
+      "車道"
+    ],
+    "body": "車道を走るのが怖い？"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:15",
+    "type": "対話中の発言",
+    "category": 2,
+    "tags": [
+      "法律",
+      "共有",
+      "地球",
+      "鬼ごっこ",
+      "ルール"
+    ],
+    "body": "法律がこの世にあるのは、人間が地球という共有財産を共有するために、ある一定のラインを引くことなのではないか。鬼ごっこにタッチすると鬼に変わるという明確なルールがなければ、ゲームは成立しない。アイコンタクトしただけで鬼になる可能性だってあるし、そもそも勝ち負けが存在しない。"
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:21",
+    "type": "対話中の発言",
+    "category": 1,
+    "tags": [
+      "歩道",
+      "赤信号",
+      "欲求",
+      "意志"
+    ],
+    "body": "結局、歩道を走るのも、赤信号を無視するのも、自分たちがそうしたいから行われていること。",
+    "note": "行為の動機についての仮説。信号を無視した場合の安全性は検証していない。"
+  },
+  {
+    "date": "2026-12-08",
+    "time": "",
+    "type": "対話中の発言",
+    "category": 3,
+    "tags": [
+      "クラブ",
+      "踊り",
+      "裁量",
+      "秩序",
+      "境界線"
+    ],
+    "body": "クラブで起こった踊ってはダメというのも、難しいとこで、\n踊りというものは、音に合わせてステップを踏むだけで踊りとみなされるのか、とか。結局全て個人の裁量で変わるものを、個人の裁量だと秩序が保ちづらいから線を引いてるのかなって。",
+    "note": "どこからが踊りなのか。共通の線を引いたあと、その線を当てはめる判断は誰に委ねられるのか。"
+  }
+];
+
+records.push(...[
+  {
+    "category": 3,
+    "source": "参議院｜加賀谷健・質問第102号（二）／2013.05.15",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/183/syuh/s183102.htm",
+    "body": "「ダンス」とは何か。法律上の用語の定義を示されたい。",
+    "note": "足で拍を取るだけでも踊りなのか。当時の営業規制をめぐり、議員が定義を求めた。",
+    "tags": [
+      "ダンス",
+      "クラブ",
+      "定義"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 3,
+    "source": "内閣｜答弁第102号（一から三）／2013.05.24",
+    "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/183/touh/t183102.htm",
+    "body": "この趣旨に即して判断されることとなる。",
+    "note": "当時の政府は営業規制の目的に照らして判断すると答えた。どの動きから踊りになるかという基準は示していない。",
+    "tags": [
+      "ダンス",
+      "裁量",
+      "風営法"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 3,
+    "source": "警察庁掲載｜ヒアリング資料「音楽レストラン」p.4",
+    "url": "https://www.npa.go.jp/safetylife/hoan/huzokugyousei/02/hearing.pdf#page=4",
+    "body": "父娘でワルツを一曲踊ることに。",
+    "note": "提案者が挙げた仮想の場面。同じ動きでも、客が偶然踊る場合と店が常に場を用意する場合で線引きは変わるか。",
+    "tags": [
+      "ダンス",
+      "事例"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 3,
+    "source": "警察庁｜解釈運用基準「遊興をさせる」／2025年版",
+    "url": "https://www.npa.go.jp/laws/notification/seian/hoan/250530kaisyakuunyokijyun.pdf#page=24",
+    "body": "営業者側の積極的な行為によって客に遊び興じさせる場合",
+    "note": "ダンスの場所や音楽・照明の演出が例示される。2013年の答弁とは制度と時期が異なる。客の動きと店の働きかけを分けて読む。",
+    "tags": [
+      "クラブ",
+      "ダンス",
+      "風営法"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 2,
+    "source": "京都市｜美化の推進及び飲料容器に係る資源の有効利用の促進に関する条例 第7条（市の掲載資料）",
+    "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000180/180673/12.pdf#page=70",
+    "body": "何人も，みだりに飲料容器及び吸い殻等を捨ててはならない。",
+    "note": "第2条にはたばこの吸い殻が挙がる。「みだりに」はどんな状況を指すのか。共有する道をきれいに保つ責任を誰に求めているか。",
+    "tags": [
+      "タバコ",
+      "たばこ",
+      "ポイ捨て",
+      "条例",
+      "京都市"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 1,
+    "source": "警察庁｜大麻乱用者の実態に関する調査結果／2017年調査",
+    "url": "https://www.npa.go.jp/sosikihanzai/kikakubunseki/sotaikikaku03/h29.sotaijousei.pdf#page=59",
+    "body": "「好奇心・興味本位」が全体の54.9%を占めた。",
+    "note": "単純所持で検挙された535人分の集計。初回の経緯は「誘われて」が63.7%。誘いと本人の動機は別の質問。継続使用の理由や刑罰の抑止効果までは分からない。",
+    "tags": [
+      "薬物",
+      "大麻",
+      "動機",
+      "ドラッグ"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 1,
+    "source": "法務総合研究所｜令和2年版犯罪白書 第7編第6章第2節 7-6-2-21図",
+    "url": "https://www.moj.go.jp/content/001338450.pdf#page=136",
+    "body": "逮捕されて刑務所に入ることになった",
+    "note": "覚醒剤使用の不利益について男女とも9割超が選んだ回答。事後に感じた不利益と、使用前に本人が予想したリスクは同じだろうか。",
+    "tags": [
+      "薬物",
+      "覚醒剤",
+      "刑罰"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 1,
+    "source": "Heng・Barnes・Yam｜Journal of Applied Psychology 108巻4号（2023）抄録",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35901408/",
+    "body": "cannabis use may positively bias evaluations of creativity but have no impact on creativity",
+    "note": "大麻に関する二つの実験では、アイデアへの評価は好意的になったが、創造性自体の向上は確認されなかった。使用動機や感受性・集中力はこの結果から判断できない。",
+    "tags": [
+      "薬物",
+      "大麻",
+      "創造性",
+      "実験"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "原文抜粋"
+  },
+  {
+    "category": 1,
+    "source": "本人の問い・仮説",
+    "url": "",
+    "body": "罪が重いのになぜドラッグを摂取するのかなど。ドラッグに関しては、創造性の向上とか、感受性の向上だと思うけど。集中力向上とかね。",
+    "note": "刑罰をどれほど重く感じているか。創造性・感受性・集中力が高まるという期待は使用の動機になるのか。物質や行為ごとの罰則、効果、動機のいずれも一律には扱えない。",
+    "tags": [
+      "ドラッグ",
+      "薬物",
+      "仮説",
+      "感受性",
+      "集中力"
+    ],
+    "date": "2026-12-08",
+    "time": "",
+    "type": "本人の発言"
+  }
+]);
+records.push(
+ {date:"2026-12-08",time:"",category:2,type:"本人の問い",tags:["ルール","マナー","法律","境界線"],body:"ルールとマナーの違いとかも必要かな。",note:"ルールは集団で共有する行為の基準、マナーは相手への配慮として期待される振る舞い、と仮に置く。両者は重なりうる。罰則のない鬼ごっこの決まりもルールだ。どんなときに、誰が、配慮を求めるだけでは足りないと判断するのか。"},
+ {date:"2026-12-08",time:"",category:2,type:"原文抜粋",source:"京都市「路上喫煙について」市の回答（2025年7月1日回答）",url:"https://www.city.kyoto.lg.jp/sogo/page/0000344336.html",tags:["マナー","ルール","たばこ","路上喫煙","条例","京都市"],body:"喫煙者に対して努力義務を課して、市内全域での喫煙マナーの向上を図っております。",note:"市は、屋外の公共の場所で路上喫煙を控える努力義務と、特定の区域で過料を徴収する仕組みを説明する。マナーを促すためにも条例が使われる。同じ行為でも、なぜ場所によって対応を変えるのか。吸い殻を捨てる行為とは区別して考える。"}
+);
+
+records.push({date:"2026-12-08",time:"",category:2,type:"本人の発言・結論の原文",tags:["結論","共有","継続","自由","境界線"],body:"法律というラインがあるけど、それを破ったり守ったりするのは個人の自由。取り締まるものであって、縛るような意図そのものではないはず。ただし、私利私欲だけで動いていると、それはそれは世界が荒れてしまうし、継続しない。そのための、律するラインである",note:"法律とは、異なる欲求や意志を持つ人間が、同じ世界を共有し続けるために設けた、自らを律するための境界線である。"});
+
+records.push({date:"2026-12-08",time:"",category:3,type:"本人の発言・問いの追記",tags:["良し悪し","倫理","判断","自転車","法律"],body:"法律がどうってことではなく、ものの良し悪しとして見る必要もあるかも・",note:"仮に自転車が通ってよい歩道でも、ベルで道を譲るよう求められたら何が引っかかるのか。行為を判断するとき、法律、意図、相手への影響、公平さのどれを手がかりにしているのか。"});
+
+</script>
+<script>
+const worldSources=[{"c": "フランス", "t": "法令", "h": "1905年政教分離法第1条", "n": "良心の自由と礼拝の自由を保障し、公の秩序のための制約に言及。宗教と公共空間を考える出発点。", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006340313", "g": "宗教・地政学と法", "voice": true}, {"c": "フランス", "t": "公的解説", "h": "アルザス・モゼルに残る宗教法", "n": "国境の移動と政教分離法の適用範囲。領土の歴史が国内の制度差に残った事例。13頁。", "url": "https://www.vie-publique.fr/files/rapport/pdf/285871.pdf#page=13", "g": "宗教・地政学と法", "voice": true}, {"c": "ドイツ", "t": "法令", "h": "基本法140条とワイマール憲法139条", "n": "日曜と公認の祝日を休息と精神的向上の日として保護。宗教に由来する暦と労働時間の接点。", "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html", "g": "宗教・地政学と法", "voice": true}, {"c": "フィンランド", "t": "公的解説", "h": "オーランド諸島の特別な地位", "n": "スウェーデンとの帰属問題が自治や言語の保障、非武装化とどう結びついたか。フィンランド外務省。", "url": "https://um.fi/the-special-status-of-the-aland-islands", "g": "宗教・地政学と法", "voice": true}, {"c": "宗教史", "t": "宗教文献", "h": "クルアーン第2章173節の対訳", "n": "豚肉などの禁忌と、やむを得ない場合の扱い。宗教上の教えがそのまま各国の法令になるとは限らない。", "url": "https://corpus.quran.com/translation.jsp?chapter=2&verse=173", "g": "宗教・地政学と法", "voice": true}, {"c": "国際", "t": "条約", "h": "国連憲章第2条・第51条", "n": "国家間の武力行使の禁止と自衛権。政治家個人の言動と国家の法的責任を区別する。", "url": "https://www.un.org/en/about-us/un-charter/full-text", "g": "宗教・地政学と法", "voice": true}, {"c": "日本", "t": "公的解説", "h": "1948年の大麻取締法と占領政策", "n": "厚生労働省資料。GHQの指摘と麻農家保護のための免許制。米国たばこ産業の利益が目的だったという推測は裏付けられない。", "url": "https://www.mhlw.go.jp/content/11121000/001392806.pdf#page=58", "g": "宗教・地政学と法", "voice": true}, {"c": "英国", "t": "思想書", "h": "J・S・ミル『自由論』第1章", "n": "本人の利益を理由にした介入と、他者への危害を防ぐ介入。法律の正当性を考えるための思想上の立場。", "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm", "g": "自由と制限", "voice": true}, {"c": "EU", "t": "法令", "h": "EU基本権憲章52条1項", "n": "権利制限の法的根拠、権利の本質、必要性、比例性。EU法の適用範囲に注意。", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12007P052", "g": "自由と制限", "voice": true}, {"c": "英国", "t": "判決", "h": "欧州人権裁判所・エウェイダほか対英国", "n": "2013年判決94〜100段落。航空会社と病院での十字架の着用。同じ宗教的表現でも制限の理由で評価が分かれた。", "url": "https://hudoc.echr.coe.int/?i=001-115881", "g": "自由と制限", "voice": true}, {"c": "フランス", "t": "法令", "h": "教育法典L141-5-1条", "n": "公立の小中高校で生徒が宗教への帰属を顕示する服装・標章を規制。公共空間全体への禁止とは異なる。", "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006524456/2026-09-14", "g": "自由と制限", "voice": true}, {"c": "イラン", "t": "国連調査", "h": "ヒジャブ着用義務をめぐる国連調査団報告", "n": "2024年9月。服装を強制する国家の取締りが女性や少女の生活に与えた影響。", "url": "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmi-iran/FFM-Iran-Update-13-September-2024.pdf#page=4", "g": "自由と制限", "voice": true}, {"c": "日本", "t": "議事録", "h": "1951年5月26日参議院本会議", "n": "ヒロポンなどの医療利用と依存被害を当時の議員がどう説明したか。規制の形成過程を追う。", "url": "https://kokkai.ndl.go.jp/simple/detail?minId=101015254X04719510526", "g": "自由と制限", "voice": true}, {"c": "台湾", "t": "法令", "h": "文化藝術獎助及促進條例第15条", "n": "公有建築物と重大公共工程の公共芸術費は原則として造価の1％以上。作品購入だけに限らない。", "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170006", "g": "芸術と税制", "voice": true}, {"c": "米国", "t": "公的解説", "h": "米国内国歳入庁・寄付控除の手引き526", "n": "絵画の寄贈と団体の活動目的、評価額、控除限度の関係。購入額と同じだけ税金が減るという意味ではない。", "url": "https://www.irs.gov/publications/p526", "g": "芸術と税制", "voice": true}, {"c": "日本", "t": "公的解説", "h": "文化庁・特定美術品の相続税納税猶予", "n": "一定の美術品の長期寄託と保存活用を条件にした制度。納税猶予と免税の違いを確認する。", "url": "https://www.bunka.go.jp/seisaku/bunkazai/bijutsuhinsozoku/pdf/92109701_06.pdf#page=1", "g": "芸術と税制", "voice": true}, {"c": "西欧", "t": "調査", "h": "Pew研究所・宗教的帰属の調査", "n": "2018年公表。国別の宗派構成、無宗教、自己認識を比較する。国籍から個人の信仰は分からない。", "url": "https://www.pewresearch.org/religion/2018/05/29/religious-identity/", "g": "宗教・気候と経済", "voice": true}, {"c": "旧プロイセン", "t": "実証研究", "h": "ベッカーとヴェスマン・聖書と識字", "n": "19世紀後半の郡別データで、宗派と経済発展の関係を識字・教育から検討。", "url": "https://academic.oup.com/qje/article-abstract/124/2/531/1905076", "g": "宗教・気候と経済", "voice": true}, {"c": "ドイツ語圏", "t": "実証研究", "h": "カントーニ・宗教改革と都市成長", "n": "都市人口を比較するとプロテスタント化による明確な成長効果は見いだされなかった。指標の違いにも注目。", "url": "https://academic.oup.com/jeea/article-abstract/13/4/561/2319778", "g": "宗教・気候と経済", "voice": true}, {"c": "中欧", "t": "実証研究", "h": "宗教改革と資源の再配分", "n": "閉鎖された修道院の財産、教育、職業、建設の用途を追う。富の移転と経済全体の成長を区別する。", "url": "https://academic.oup.com/qje/article/133/4/2037/5033707", "g": "宗教・気候と経済", "voice": true}, {"c": "ヨルダン渓谷", "t": "考古学研究", "h": "約1万1000年前の穀物貯蔵施設", "n": "農耕の本格化以前の保存技術。寒さだけで蓄積の有無を説明できるか考える材料。", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2700141/", "g": "宗教・気候と経済", "voice": true}, {"c": "欧州", "t": "統計", "h": "Eurostat・相対的所得貧困率", "n": "ilc_li02。2024年、全年齢・全性別、各国の等価可処分所得の中央値60％未満を選択。", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table?lang=en", "g": "欧州の貧困", "voice": true}, {"c": "欧州", "t": "統計", "h": "Eurostat・貧困または社会的排除のリスク", "n": "ilc_peps01n。所得、物質的・社会的剝奪、世帯の就業状況を組み合わせる。", "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=en", "g": "欧州の貧困", "voice": true}, {"c": "欧州", "t": "統計", "h": "Eurostat・購買力調整済み一人あたりGDP", "n": "tec00114。EU平均を100とした生産水準。家計の所得分布とは区別する。", "url": "https://ec.europa.eu/eurostat/databrowser/view/tec00114/default/table?lang=en", "g": "欧州の貧困", "voice": true}, {"c": "欧州", "t": "指標解説", "h": "Eurostat・所得貧困率の定義", "n": "社会移転後の所得で判定。国により基準額が変わる。", "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AAt-risk-of-poverty_rate", "g": "欧州の貧困", "voice": true}, {"c": "欧州", "t": "指標解説", "h": "Eurostat・AROPEの定義", "n": "複数の条件に当てはまっても一人として数える。三つの比率を足さない。", "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?stable=0&title=Glossary%3AAt_risk_of_poverty_or_social_exclusion_%28AROPE%29", "g": "欧州の貧困", "voice": true}, {"c": "イタリア", "t": "統計", "h": "イタリア統計局・2024年の絶対的貧困", "n": "世帯の消費支出を用いて北西、北東、中部、南部・島しょを比較。EUの人数ベースの相対指標とは異なる。", "url": "https://www.istat.it/en/press-release/istat-poverty-statistics-year-2024/", "g": "欧州の貧困", "voice": true}, {"c": "ウル第三王朝", "t": "史料", "h": "裁判手続を記した粘土板", "n": "ペン博物館が裁判記録に分類する史料。ハンムラビ以前にも紛争を記録した例がある。目録だけでは判決の内容は分からない。", "url": "https://collections.penn.museum/collections/object/585723", "g": "法の起源と権力"}, {"c": "古代カネシュ", "t": "史料", "h": "商人二人が争った文書の所有権", "n": "双方が自分のものだと主張する文書をめぐり、互いを盗みで訴えた。証人の前での証言が残る。判決とは区別する。", "url": "https://www.metmuseum.org/art/collection/search/325846", "g": "法の起源と権力"}, {"c": "古代カネシュ", "t": "史料", "h": "銀の貸付の清算証書", "n": "すでに返したという事実を、どうやって後から示せるか。メトロポリタン美術館の粘土板。", "url": "https://www.metmuseum.org/art/collection/search/325857", "g": "法の起源と権力"}, {"c": "古代カネシュ", "t": "史料", "h": "証人の前での陳述", "n": "当事者の言葉を第三者が聞き、文字で残す。誰が立ち会えば約束を信用できるか。", "url": "https://www.metmuseum.org/art/collection/search/325861", "g": "法の起源と権力"}, {"c": "古代ニップル", "t": "史料", "h": "殺人事件の模擬裁判", "n": "ペン博物館は書記教育用の模擬裁判と分類。裁き方を教える教材と、実際の判決記録を分けて読む。", "url": "https://collections.penn.museum/collections/object/582027", "g": "法の起源と権力"}, {"c": "バビロニア", "t": "史料", "h": "ハンムラビ法典第5条　裁く側の責任", "n": "文書に残した判決を後から変更した裁判官への制裁を規定。判断する側の裁量にも線を引く。", "url": "https://ehammurabi.org/law/5", "g": "法の起源と権力"}, {"c": "バビロニア", "t": "史料", "h": "ハンムラビ法典第7条　取引と証人", "n": "他人の子や奴隷から証人や契約なしで財物を取得する場合などを規定。誰との取引に何が要求されたか。", "url": "https://ehammurabi.org/law/7", "g": "法の起源と権力"}, {"c": "バビロニア", "t": "史料", "h": "ハンムラビ法典第48条　不作と負債", "n": "洪水や水不足などで収穫を失った年の穀物返済と利息を扱う。災害の負担を貸し手と借り手でどう分けるか。", "url": "https://ehammurabi.org/law/48", "g": "法の起源と権力"}, {"c": "古代アテネ", "t": "史料", "h": "ドラコンの殺人法を再掲する決議", "n": "既存の法を改めて石に刻み、掲示するよう命じた。法を作ることと、人々が参照できる状態にすることの違い。", "url": "https://www.atticinscriptions.com/inscription/StroudDrakon/42-7-l-12", "g": "法の起源と権力"}, {"c": "古代アテネ", "t": "史料", "h": "僭主政を防ぐ法律", "n": "前337／336年。民主政が覆された場合の評議員の行動にも制約を設ける。秩序を守る権力を誰が制限するのか。", "url": "https://atticinscriptions.com/inscription/Schwenk/6", "g": "法の起源と権力"}, {"c": "古代メソポタミア", "t": "史料", "h": "ウル・ナンマ法典の復元テキスト", "n": "複数の写本からまとめた条文。現存する初期の法典と、人類が最初に作った決まりを区別する。", "url": "https://cdli.earth/artifacts/432130", "g": "法の起源と権力"}, {"c": "古代メソポタミア", "t": "史料研究", "h": "ウル・ナンマ法典の粘土円筒", "n": "破損した資料からどのように本文を読み取るのか。復元の限界も見える。", "url": "https://cdli.earth/articles/cdln/2015-3", "g": "法の起源と権力"}, {"c": "バビロニア", "t": "史料", "h": "ハンムラビ法典の石碑", "n": "ルーヴル所蔵品。法を石に刻み、王の姿を添えることにはどんな意味があったか。", "url": "https://collections.louvre.fr/ark%3A/53355/cl010174436", "g": "法の起源と権力"}, {"c": "バビロニア", "t": "史料", "h": "ハンムラビ法典の英訳", "n": "第196〜201条を比較。同じ身体被害でも身分によって償いが異なる。英訳は旧訳。", "url": "https://avalon.law.yale.edu/ancient/hamcode.asp", "g": "法の起源と権力"}, {"c": "イングランド", "t": "史料", "h": "マグナ・カルタ1297年版", "n": "第29条。自由人の保護は、当時の誰に及んだか。", "url": "https://www.archives.gov/files/press/press-kits/magna-carta/magna-carta-translation.pdf#page=1", "g": "法の起源と権力"}, {"c": "イングランド", "t": "公的解説", "h": "1689年の権利章典", "n": "法を停止する王の権限を制限する。線を引く人を誰が律するのか。", "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/revolution/collections1/collections-glorious-revolution/billofrights/", "g": "法の起源と権力"}, {"c": "日本", "t": "法令資料", "h": "改正民法の公布と施行", "n": "2022年4月施行。女性は原則16歳から18歳へ。男性は従来から18歳だった。", "url": "https://www.moj.go.jp/MINJI/minji07_00218", "g": "婚姻と年齢"}, {"c": "日本", "t": "公的解説", "h": "婚姻開始年齢をそろえた理由", "n": "改正時にすでに16歳以上だった女性の経過措置を確認。施行直後の数字を読む鍵。", "url": "https://www.moj.go.jp/MINJI/minji07_00238", "g": "婚姻と年齢"}, {"c": "日本", "t": "統計", "h": "夫妻の結婚生活開始年齢と婚姻件数", "n": "各歳別の集計。結婚生活を始めた年齢と届出時の年齢を混同しない。当年中に届け出た組が対象。", "url": "https://www.e-stat.go.jp/dbview?sid=0003411856", "g": "婚姻と年齢"}, {"c": "日本", "t": "統計", "h": "2023年人口動態統計の婚姻動向", "n": "全国の婚姻総数や平均初婚年齢を背景として確認。総数の減少だけで改正の影響は判定できない。", "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai23/dl/gaikyouR5.pdf#page=16", "g": "婚姻と年齢"}, {"c": "イングランド・ウェールズ", "t": "法令", "h": "婚姻最低年齢法第1条", "n": "年齢要件と従来の同意手続きをどのように改めたか、条文を読む。", "url": "https://www.legislation.gov.uk/ukpga/2022/28/section/1", "g": "婚姻と年齢"}, {"c": "イングランド・ウェールズ", "t": "公的解説", "h": "2023年の18歳への引き上げ", "n": "法的な婚姻登録を伴わない儀式までどう扱うか。日本と比較したい。", "url": "https://www.gov.uk/government/news/legal-age-of-marriage-in-england-and-wales-rises-to-18", "g": "婚姻と年齢"}, {"c": "英国", "t": "統計", "h": "強制婚担当部局の2024年統計", "n": "支援した事例の年齢分布を調べる。相談件数には通報や発見のしやすさも影響する。", "url": "https://www.gov.uk/government/statistics/forced-marriage-unit-statistics-2024/forced-marriage-unit-statistics-2024", "g": "婚姻と年齢"}, {"c": "メキシコ", "t": "実証研究", "h": "婚姻年齢を18歳に上げた後", "n": "正式な婚姻から非公式な共同生活への移行を検討。出産や就学も併せて測った点が重要。", "url": "https://repositorio.utdt.edu/items/1ecbe519-6581-41e8-bc98-5ced5b899748", "g": "婚姻と年齢"}, {"c": "世界", "t": "統計", "h": "UNICEFの児童婚に関する国際報告", "n": "正式な結婚と婚姻に相当する関係を含む指標で、地域ごとの変化を比べる。", "url": "https://data.unicef.org/resources/is-an-end-to-child-marriage-within-reach/", "g": "婚姻と年齢"}, {"c": "多国間", "t": "実証研究", "h": "最低婚姻年齢法と若年出産", "n": "1989〜2007年の国際比較。例外を認める法律と認めない法律を区別している。", "url": "https://pubmed.ncbi.nlm.nih.gov/25525281/", "g": "婚姻と年齢"}, {"c": "国際", "t": "法令", "h": "婚姻の同意・最低年齢・登録に関する条約", "n": "第2条の最低年齢と例外、第3条の登録を比較する。", "url": "https://www.ohchr.org/sites/default/files/convention.pdf#page=1", "g": "婚姻と年齢"}, {"c": "国際", "t": "史料", "h": "世界人権宣言第16条", "n": "婚姻の自由と当事者の合意。本人の選択を尊重することと保護することはどう両立するか。", "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights", "g": "婚姻と年齢"}, {"c": "インド", "t": "実証研究", "h": "1993〜2021年の児童婚", "n": "州・連邦直轄領別、男女別の変化。全国平均で見えない地域差を探す。", "url": "https://pubmed.ncbi.nlm.nih.gov/38109909/", "g": "婚姻と年齢"}, {"c": "米国", "t": "法令", "h": "禁酒法の導入と廃止", "n": "合衆国憲法修正第18条・第21条。何が禁じられ、どのように撤回されたかを対で読む。", "url": "https://www.archives.gov/founding-docs/amendments-11-27", "g": "飲酒・喫煙"}, {"c": "米国", "t": "実証研究", "h": "禁酒法下の飲酒量推計", "n": "施行直後に減った消費が後に持ち直したという推計。禁止下で見えにくい消費をどう測ったか。", "url": "https://www.nber.org/papers/w3675", "g": "飲酒・喫煙"}, {"c": "米国", "t": "実証研究", "h": "酒・薬物の禁止政策と暴力", "n": "取締りと暴力の関係を分析。禁止の副作用という仮説を検討する一研究。", "url": "https://www.nber.org/system/files/working_papers/w6950/w6950.pdf#page=2", "g": "飲酒・喫煙"}, {"c": "スコットランド", "t": "公的解説", "h": "アルコール最低単価制度", "n": "購入を禁止せず、価格に下限を設ける。誰の消費を変えようとしたのか。", "url": "https://www.gov.scot/policies/alcohol-and-drugs/minimum-unit-pricing/", "g": "飲酒・喫煙"}, {"c": "スコットランド", "t": "実証研究", "h": "最低単価導入後の死亡と入院", "n": "イングランドを比較対象とし、飲酒に起因する死亡と入院を別々に評価した。", "url": "https://pubmed.ncbi.nlm.nih.gov/36963415/", "g": "飲酒・喫煙"}, {"c": "スコットランド", "t": "実証研究", "h": "最低単価制度と交通事故", "n": "同じ政策でも交通事故に注目するとどう見えるか。健康への影響と比較する。", "url": "https://pubmed.ncbi.nlm.nih.gov/37853919/", "g": "飲酒・喫煙"}, {"c": "国際", "t": "公的解説", "h": "WHOたばこ規制枠組条約第8条", "n": "他者の煙から守るべき場所を、職場・公共交通などの場面から考える。", "url": "https://www.who.int/teams/health-promotion/tobacco-control/implementing/measures", "g": "飲酒・喫煙"}, {"c": "スコットランド", "t": "実証研究", "h": "禁煙法と急性冠症候群の入院", "n": "喫煙者と非喫煙者の双方を調査。誰の健康が変わったか。", "url": "https://pubmed.ncbi.nlm.nih.gov/18669427/", "g": "飲酒・喫煙"}, {"c": "アイルランド", "t": "実証研究", "h": "屋内禁煙とバー従業員の健康", "n": "北アイルランドを比較対象に、受動喫煙の指標と自覚症状の変化を追う。", "url": "https://pubmed.ncbi.nlm.nih.gov/16230313/", "g": "飲酒・喫煙"}, {"c": "アイルランド", "t": "実証研究", "h": "屋内禁煙とバーの売上", "n": "健康指標だけでなく店の営業への影響を検討。従業員と経営者の視点を比べる。", "url": "https://pubmed.ncbi.nlm.nih.gov/24105827/", "g": "飲酒・喫煙"}, {"c": "南アフリカ", "t": "実証研究", "h": "たばこ規制の政策評価", "n": "規制がなかった場合の消費を他国のデータから推定。価格と広告規制の組み合わせを見る。", "url": "https://pubmed.ncbi.nlm.nih.gov/27601453/", "g": "飲酒・喫煙"}, {"c": "オーストラリア", "t": "政策評価", "h": "たばこの包装統一と喫煙率", "n": "商品の外観を規制することで、購入や喫煙の選択はどう変化したか。", "url": "https://www.health.gov.au/resources/publications/study-of-the-impact-of-the-tobacco-plain-packaging-measure-on-smoking-prevalence-in-australia?language=en", "g": "飲酒・喫煙"}, {"c": "カナダ", "t": "政策評価", "h": "大麻法の施行後レビュー", "n": "専門家委員会が若者の保護、違法市場、健康など複数の目的を評価した。", "url": "https://www.canada.ca/en/health-canada/services/publications/drugs-medication/legislative-review-cannabis-act-final-report-expert-panel.html", "g": "薬物と規制"}, {"c": "カナダ", "t": "統計", "h": "2024年カナダ大麻調査", "n": "使用状況と入手先の推移を確認。合法的な購入先への移行と使用者の増減を切り分ける。", "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/research-data/canadian-cannabis-survey-2024-summary.html", "g": "薬物と規制"}, {"c": "ウルグアイ", "t": "実証研究", "h": "大麻合法化と若者の使用", "n": "他地域を組み合わせた比較から、若者の使用と入手しやすさの認識を検討。", "url": "https://pubmed.ncbi.nlm.nih.gov/32388170/", "g": "薬物と規制"}, {"c": "ポルトガル", "t": "実証研究", "h": "非犯罪化を経験した警察の視点", "n": "制度の変更を現場で運用する人々に注目。取締りの役割はどう変わったか。", "url": "https://pubmed.ncbi.nlm.nih.gov/42238309/", "g": "薬物と規制"}, {"c": "ポルトガル", "t": "実証研究", "h": "非犯罪化と違法市場の価格", "n": "個人所持の扱いを変えた後、市場には変化があったか。合法化との違いに注意。", "url": "https://pubmed.ncbi.nlm.nih.gov/27940068/", "g": "薬物と規制"}, {"c": "米国・オレゴン州", "t": "実証研究", "h": "非犯罪化と過量摂取死亡", "n": "フェンタニルの流通時期を考慮すると政策の推定結果はどう変わるか。", "url": "https://pubmed.ncbi.nlm.nih.gov/39235814/", "g": "薬物と規制"}, {"c": "米国・西部", "t": "実証研究", "h": "所持に関する法改正後の1年間", "n": "オレゴン州とワシントン州の死亡動向。観察期間の長さで解釈が変わるか。", "url": "https://pubmed.ncbi.nlm.nih.gov/37755815/", "g": "薬物と規制"}, {"c": "カナダ", "t": "実証研究", "h": "自転車ヘルメット義務化と頭部外傷", "n": "導入前から続く減少傾向を考慮。施行後の減少をそのまま法律の効果と呼べるか。", "url": "https://pubmed.ncbi.nlm.nih.gov/23674137/", "g": "交通と安全"}, {"c": "ベトナム", "t": "実証研究", "h": "二輪車のヘルメット着用義務", "n": "対象地域の負傷と死亡を前後比較。自転車とは車種や移動環境が異なる。", "url": "https://pubmed.ncbi.nlm.nih.gov/28448166/", "g": "交通と安全"}, {"c": "英国・ロンドン", "t": "実証研究", "h": "時速20マイル区域と死傷者", "n": "区域の内外を比較。周辺道路へ危険が移動した可能性も検討する。", "url": "https://pubmed.ncbi.nlm.nih.gov/20007666/", "g": "交通と安全"}, {"c": "英国・ロンドン", "t": "実証研究", "h": "速度規制と地域格差", "n": "同じ速度規制の恩恵が社会経済的条件の違う地域にどう分配されたか。", "url": "https://pubmed.ncbi.nlm.nih.gov/21081310/", "g": "交通と安全"}, {"c": "米国", "t": "実証研究", "h": "運転中の文字入力規制と交通死亡", "n": "禁止の対象と取締り方法を比較。違反だけを理由に車を止められるかが論点。", "url": "https://pubmed.ncbi.nlm.nih.gov/24922151/", "g": "交通と安全"}, {"c": "英国", "t": "公的解説", "h": "1833年工場法と児童労働", "n": "年齢、労働時間、就学について線を引いた。誰が工場で守らせたのか。", "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/factoryact/", "g": "労働・教育・権利"}, {"c": "英国", "t": "公的解説", "h": "工場法のその後", "n": "対象となる職場や労働者の範囲が広がる過程。最初の法律が取りこぼした人を探す。", "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/laterfactoryleg/", "g": "労働・教育・権利"}, {"c": "米国", "t": "実証研究", "h": "義務教育と就学年数・所得", "n": "出生時期と退学可能年齢を使った分析。教育を義務づけた影響をどう推定するか。", "url": "https://www.nber.org/papers/w3572", "g": "労働・教育・権利"}, {"c": "米国", "t": "実証研究", "h": "最低賃金と飲食店雇用", "n": "ニュージャージー州とペンシルベニア州の店舗を比較。隣接する州を比較する利点と限界。", "url": "https://www.nber.org/papers/w4509", "g": "労働・教育・権利"}, {"c": "米国・カリフォルニア州", "t": "実証研究", "h": "有給家族休暇と長期のキャリア", "n": "行政記録を用い、出産後の長期的な就労や所得を追う。休暇取得だけでは見えない影響。", "url": "https://www.nber.org/papers/w26416", "g": "労働・教育・権利"}, {"c": "米国・カリフォルニア州", "t": "実証研究", "h": "有給家族休暇と出産後の就業", "n": "休暇を取る期間や仕事への復帰を検討。長期的な所得の研究と対で読む。", "url": "https://www.nber.org/papers/w19741", "g": "労働・教育・権利"}, {"c": "米国", "t": "史料", "h": "女性参政権と憲法修正第19条", "n": "性別による投票権の制限を禁じた原文。権利の明文化と実際の投票機会を区別する。", "url": "https://www.archives.gov/milestone-documents/19th-amendment", "g": "労働・教育・権利"}];
+
+</script>
+<script>
+const groups=[
+ ['歩道ですれ違う','歩行者の側から見た、自転車との距離や相手の振る舞い。'],
+ ['行為の動機','早く着きたい、怖いといった気持ちから、行為の理由を考える。'],
+ ['ルールと共有','同じ場所や遊びを共有するとき、共通の決まりが果たす役割。'],
+ ['境界線と裁量','ある動きを踊りとみなすか。決まりを当てはめる人の判断に注目する。']
+];
+const origins=[
+ ['self','自問自答','歩道ですれ違ったとき、自分の中に浮かんだ疑問や違和感。'],
+ ['friends','友達との対話','友達の言葉を受けて問い直したこと。研究ノートと録音の要約。'],
+ ['ai','AIとの会話','ChatGPTやCodexとのやりとりで、本人が言葉にした問いや仮説。'],
+ ['sources','参照資料','原文抜粋と世界の資料集。法令・統計・判決・研究論文など。']
+];
+const originName=Object.fromEntries(origins.map(([key,name])=>[key,name]));
+for(const r of records)r.origin=r.url?'sources':r.type.startsWith('素材庫')?'self':'ai';
+groups.push(['社会と制度','国境や宗教、経済の違いを手がかりに、法律が暮らしとどう関わるかを考える。']);
+const friendNotes=[
+ ['2026-12-07','初版の振り返り','origin',2,['自転車','法律','出発点'],'自転車について友達と話すうちに、歩道での出来事は問いのきっかけだと捉え直した。なぜ人は法律を破るのか。そもそも、なぜ法律があるのか。'],
+ ['2026-12-08','録音16　0:00〜','voice16',2,['問い','対話','国境'],'「法律とは何か」への答えを聞くほかに、友達から別の問いを返してもらう。その言葉を聞いて、自分は何をもう一度考えたくなるか。'],
+ ['2026-12-08','録音17　2:30・4:24頃','voice17',3,['自由','制限','権力','宗教','表現','文化'],'人を守るためのルールが、その人を縛り始めるのはいつか。本人が引き受ける危険が周囲にも及ぶとき、どこまで自由を制限してよいのか。'],
+ ['2026-12-08','録音18　0:00〜','voice18',4,['欧州','宗教','貧困','地図','カトリック','プロテスタント'],'ヨーロッパの宗派の分布と貧困の分布は、本当に重なるのか。イタリアとスイスを手がかりに、富を蓄えることと社会に還元することを考えた。'],
+ ['2026-12-08','録音19　0:00〜','voice19',4,['欧州','宗教','富','GDP','地政学','気候','地図'],'教会建築に残った富と、産業に回った富。今のGDPで両方を捉えられるだろうか。宗教や地政学を手がかりに地図を見比べる案が出た。']
+];
+for(const [date,time,id,category,tags,body] of friendNotes)records.push({origin:'friends',date,time,category,tags,body,type:'対話の要約',detail:'notes.html#'+id});
+const topicNotes={
+ '宗教・地政学と法':'国境や信仰が制度の違いとして残る過程。',
+ '自由と制限':'個人の選択を制限する理由と、その限界。',
+ '芸術と税制':'寄付や相続の仕組みと文化の継続。',
+ '宗教・気候と経済':'信仰や自然環境と、富の蓄積・分配との関係。',
+ '欧州の貧困':'貧困や社会的排除を測る指標と地域差。',
+ '法の起源と権力':'古代の記録や法典から、裁く側の権限をたどる。',
+ '婚姻と年齢':'年齢の線引きと、結婚・就学・出産の選択。',
+ '飲酒・喫煙':'規制を導入した後の健康や暮らしの変化。',
+ '薬物と規制':'法改正の影響を調べた調査や政策評価。',
+ '交通と安全':'交通規制と事故・けがの変化。',
+ '労働・教育・権利':'働き方や教育、政治参加を変えた制度。'
+};
+for(const r of worldSources){
+ let category=groups.findIndex(([label])=>label===r.g);
+ if(category<0)category=groups.push([r.g,topicNotes[r.g]])-1;
+ records.push({origin:'sources',category,date:'2026-12-08',type:r.t+'　／　要約',source:r.h+'　｜　'+r.c,body:r.n,url:r.url,summary:true,tags:[r.t,r.c,...(r.voice?['対話関連']:[])]});
+}
+records.sort((a,b)=>a.date.localeCompare(b.date));
+const el=id=>document.getElementById(id);
+function add(parent,name,text,cls){
+ const node=document.createElement(name);node.textContent=text;if(cls)node.className=cls;parent.append(node);return node;
+}
+const params=new URLSearchParams(location.search);
+let origin=origins.some(([k])=>k===params.get('origin'))?params.get('origin'):'';
+let group=Number(params.get('group')??-1),tag=params.get('tag')||'';
+if(!groups[group])group=-1;
+const q=el('q'),order=el('order');
+q.value=params.get('q')||'';
+order.value=params.get('order')==='desc'?'desc':'asc';
+const norm=s=>s.normalize('NFKC').toLowerCase().trim();
+function button(p,label,action,cls){const b=add(p,'button',label,cls);b.onclick=action;return b}
+const originButtons=[['','すべて',''],...origins].map(([key,name,desc])=>{
+ const b=button(el('origins'),'',()=>{origin=key;render()},'origin');
+ add(b,'strong',name);add(b,'span',records.filter(r=>!key||r.origin===key).length+'件');
+ if(desc)add(b,'small',desc);return [key,b];
+});
+const groupButtons=[['すべての資料',''],...groups].map(([name,desc],i)=>{
+ const b=button(el('groups'),'',()=>{group=i-1;render()},'group');
+ add(b,'strong',name);add(b,'span',records.filter(r=>!i||r.category===i-1).length+'件');
+ if(desc)add(b,'small',desc);return b;
+});
+const tags=[...new Set(['対話関連','法令','統計','判決','実証研究',...records.flatMap(r=>r.tags)])];
+if(!tags.includes(tag))tag='';
+function tagButton(parent,t){
+ let b=button(parent,'#'+t,()=>{tag=tag===t?'':t;render();if(parent!==el('tags'))el('total').scrollIntoView({block:'center'})},'tag');
+ b.setAttribute('aria-pressed',String(tag===t));return b;
+}
+const tagButtons=tags.map(t=>tagButton(el('tags'),t));
+function reset(){origin='';q.value='';group=-1;tag='';render();q.focus()}
+function render(){
+ const terms=norm(q.value).split(/\s+/).filter(Boolean);
+ const list=records.filter(r=>{
+ const hay=norm([originName[r.origin],r.body,r.source,r.note,r.type,r.date,r.date.replaceAll('-','.'),r.time,...groups[r.category],...r.tags].join(' '));
+ return (!origin||origin===r.origin)&&(group===-1||r.category===group)&&(!tag||r.tags.includes(tag))&&terms.every(t=>hay.includes(t.replace(/^#/,'')));
+ });
+ if(order.value==='desc')list.reverse();
+ originButtons.forEach(([key,b])=>b.setAttribute("aria-pressed",String(key===origin)));
+ groupButtons.forEach((b,i)=>{
+  b.setAttribute('aria-pressed',String(i-1===group));
+  const count=records.filter(r=>(!origin||r.origin===origin)&&(!i||r.category===i-1)).length;
+  b.children[1].textContent=count+'件';b.hidden=!count&&i-1!==group;
+ });
+ tagButtons.forEach((b,i)=>b.setAttribute('aria-pressed',String(tag===tags[i])));
+ el('total').textContent=list.length+' / '+records.filter(r=>!origin||origin===r.origin).length+'件';
+ el('result-title').textContent=originName[origin]||'記録と資料';
+ const active=el('active');active.replaceChildren();
+ if(origin||group>=0||tag||terms.length){
+ add(active,'span',[originName[origin],groups[group]?.[0],tag&&'#'+tag,terms.length?'「'+q.value+'」':''].filter(Boolean).join('　'));
+ button(active,'絞り込みを解除',reset,'clear');
+ }
+ const results=el('results');results.replaceChildren();
+ if(!list.length)add(results,'p','該当する記録はありません。検索語を短くするか、絞り込みを解除してください。','empty');
+ for(const r of list){
+
+ const item=add(results,'article','');
+ const meta=add(item,'div','','meta');add(meta,'span',originName[r.origin]+(r.origin==='self'?'（推定）':'')+'　／　'+groups[r.category][0]);add(meta,'span',[r.type,r.detail?r.time:null].filter(Boolean).join('　'));
+ if(r.url){
+  const link=add(item,'a',r.source,'source');link.href=r.url;link.target='_blank';link.rel='noopener noreferrer';
+ }
+ add(item,r.detail||r.summary?'p':'blockquote',r.body,r.detail?'digest':r.summary?'abstract':'');
+ if(r.detail){const l=add(item,'a','研究ノートで前後を読む →','source');l.href=r.detail}
+ if(r.note)add(item,'p','補足　'+r.note,'note');
+ const row=add(item,'div','','row');r.tags.forEach(t=>tagButton(row,t));
+ }
+ const url=new URL(location.href);url.search='';
+ if(origin)url.searchParams.set('origin',origin);
+ if(q.value)url.searchParams.set('q',q.value);
+ if(group>=0)url.searchParams.set('group',group);
+ if(tag)url.searchParams.set('tag',tag);
+ if(order.value==='desc')url.searchParams.set('order','desc');
+ if(location.protocol!=='file:')history.replaceState(null,'',url);
+}
+q.oninput=order.onchange=render;render();
+
+</script>
+</body></html>
